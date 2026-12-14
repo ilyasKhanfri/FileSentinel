@@ -1,0 +1,24 @@
+{
+  "liste": [
+    {
+      "type": "executable",
+      "hex": "4D5A"
+    },
+    {
+      "type": "pdf",
+      "hex": "25504446"
+    },
+    {
+      "type": "zip",
+      "hex": "504B0304"
+    },
+    {
+      "type": "jpeg",
+      "hex": "FFD8FF"
+    },
+    {
+      "type": "png",
+      "hex": "89504E47"
+    }
+  ]
+}

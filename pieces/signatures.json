@@ -1,0 +1,16 @@
+{
+  "liste": [
+    {
+      "nom": "EICAR (fichier de test)",
+      "hex": "58 35 4F 21 50 25 40 41 50"
+    },
+    {
+      "nom": "Script d’autorun",
+      "hex": "5B6175746F72756E5D"
+    },
+    {
+      "nom": "Lanceur caché (wscript)",
+      "hex": "77 73 63 72 69 70 74 ?? 65 78 65"
+    }
+  ]
+}

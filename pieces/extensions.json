@@ -1,0 +1,27 @@
+{
+  "types": {
+    "exe": "executable",
+    "dll": "executable",
+    "scr": "executable",
+    "pdf": "pdf",
+    "zip": "zip",
+    "docx": "zip",
+    "xlsx": "zip",
+    "pptx": "zip",
+    "jpg": "jpeg",
+    "jpeg": "jpeg",
+    "png": "png"
+  },
+  "dangereuses": [
+    "exe",
+    "com",
+    "scr",
+    "pif",
+    "dll",
+    "bat",
+    "cmd",
+    "vbs",
+    "js",
+    "lnk"
+  ]
+}
