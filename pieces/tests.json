@@ -1,0 +1,19 @@
+{
+  "cas": [
+    {
+      "nom": "CV_Amine.pdf",
+      "hex": "25 50 44 46",
+      "attendu": "sain"
+    },
+    {
+      "nom": "photos-vacances.jpg.exe",
+      "hex": "4D 5A 90 00",
+      "attendu": "suspect"
+    },
+    {
+      "nom": "test-eicar.txt",
+      "hex": "58 35 4F 21 50 25 40 41 50",
+      "attendu": "menace"
+    }
+  ]
+}

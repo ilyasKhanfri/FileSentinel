@@ -1,0 +1,13 @@
+{
+  "suspects": [
+    "autorun.inf",
+    "desktop.ini.lnk",
+    "recycler.lnk"
+  ],
+  "attributs": {
+    "lecture": 1,
+    "cache": 2,
+    "systeme": 4,
+    "archive": 32
+  }
+}
